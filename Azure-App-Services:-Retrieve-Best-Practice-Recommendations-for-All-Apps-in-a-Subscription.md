@@ -95,11 +95,6 @@ This Bash script is designed to retrieve and display configurations for Azure Ap
 
 ---
 
-## License
-This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for details.
-
----
-
 ## Contact
 For support or inquiries, please reach out via [GitHub Issues](https://github.com/anilpras/AzureAppServices_Pull_BestPracticesBySubscription/issues).
 
